@@ -1,0 +1,3 @@
+# Good.Games.Website
+
+Maintain this GitHub Pages website as plain static HTML/CSS, deployed from main /(root). Follow https://github.com/phillipfisher/Good.Games and its actual current registry, brand and privacy standards. Use only approved assets, verified public store URLs, and actual release evidence. Do not modify other repositories or App Store Connect unless explicitly requested. Each app gets one overview page with FAQ at #support; shared support and privacy pages cover every title. Update sitemap and cross-links for all additions. Keep all normal links relative to the project root. No trackers or external scripts. Run python3 tools/check_site.py before committing.

@@ -17,3 +17,11 @@
 @media(max-width:720px){.nav-row{flex-direction:column;align-items:flex-start;gap:0;padding-top:12px}.header nav{justify-content:flex-start;gap:0 18px;width:100%}.header nav a{padding:12px 0;font-size:14px}.home-hero{grid-template-columns:1fr}.home-art .hero-art{margin-inline:auto}.game-grid,.highlights{grid-template-columns:1fr}.section{padding-block:25px}.game-card{padding:20px}.family-banner{padding:22px}.product-hero{margin-top:20px}.app-title .app-icon{width:64px;height:64px}.help-layout{grid-template-columns:1fr}.footer-links a{padding:8px 0}.footer-links{gap:0 20px}}
 @media(max-width:360px){.wrap{width:calc(100% - 28px)}.header nav{gap:0 12px}.game-card{gap:12px}.game-card .app-icon{width:54px;height:54px}.actions .button{width:100%}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* Good.Games v1.8.1: approved portfolio source artwork and accessible brand palette. */
+:root{--ink:#101344;--paper:#F6F7FB;--accent:#6231cc}
+.brand .wordmark{display:block;background:transparent;border-radius:0;padding:0;width:210px;height:auto;max-width:100%}.footer-brand .wordmark{width:165px}.accent-band{background:#101344}
+.game-card .status.soon,.status.soon{color:#6741ac;font-weight:800}.product-title{display:flex;align-items:center;gap:20px;margin-bottom:24px}.product-title h1{margin:0;font-size:clamp(36px,5.5vw,64px)}.product-title .status{margin-bottom:4px}.product-title .app-icon{width:108px;height:108px}
+.product-split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.8fr);align-items:center;gap:32px}.product-visual{margin:0;min-width:0;overflow:hidden;border-radius:18px;background:var(--paper);border:1px solid var(--line)}.product-visual img{display:block;width:100%;height:auto}.product-visual figcaption{padding:10px 12px;font-size:13px;color:var(--muted);font-weight:650}.preview-pair{display:grid;grid-template-columns:1fr 1fr;align-items:start;gap:10px}.highlights h3{margin:0 0 8px;font-size:18px;line-height:1.3}
+@media(max-width:920px){.product-split{grid-template-columns:1fr}.product-split>.product-visual,.preview-pair{max-width:580px;width:100%;margin-inline:auto}}
+@media(max-width:720px){.brand .wordmark{width:185px}.footer-brand .wordmark{width:160px}.product-title{gap:12px}.product-title .app-icon{width:76px;height:76px}.product-title h1{font-size:clamp(32px,8vw,50px)}}
